@@ -292,26 +292,3 @@ python utils.py
 4. Test thoroughly
 5. Submit a pull request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📧 Contact
-
-**Project Repository:** [https://github.com/davidmendez10/analyst_agent](https://github.com/davidmendez10/analyst_agent)
-
-**Issues:** [https://github.com/davidmendez10/analyst_agent/issues](https://github.com/davidmendez10/analyst_agent/issues)
-
-## 🙏 Acknowledgments
-
-- Google News RSS for data source
-- Groq for LLM API
-- feedparser library for RSS parsing
-
----
-
-**Made with ❤️ for AI startup research**
